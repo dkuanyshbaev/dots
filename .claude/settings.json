@@ -1,4 +1,8 @@
 {
+  "env": {
+    "DISABLE_AUTOUPDATER": "1"
+  },
+  "includeCoAuthoredBy": false,
   "permissions": {
     "allow": [
       "Read(*)",
@@ -79,13 +83,11 @@
       "Write(**/Cargo.lock)"
     ]
   },
-  "env": {
-    "DISABLE_AUTOUPDATER": "1"
-  },
-  "includeCoAuthoredBy": false,
-  "effortLevel": "high",
-  "editorMode": "vim",
+  "model": "claude-fable-5[1m]",
   "enabledPlugins": {
     "rust-analyzer-lsp@claude-plugins-official": true
-  }
+  },
+  "effortLevel": "xhigh",
+  "editorMode": "vim",
+  "agentPushNotifEnabled": true
 }
