@@ -79,11 +79,10 @@
       "Bash(rm -fr:*)",
       "Read(**/.env)",
       "Read(**/.env.*)",
-      "Edit(**/Cargo.lock)",
-      "Write(**/Cargo.lock)"
+      "Edit(**/Cargo.lock)"
     ]
   },
-  "model": "claude-fable-5[1m]",
+  "model": "opus[1m]",
   "enabledPlugins": {
     "rust-analyzer-lsp@claude-plugins-official": true
   },

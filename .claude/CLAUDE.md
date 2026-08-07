@@ -52,6 +52,7 @@ When working in Rust:
 - Don't refactor code you weren't asked to touch.
 - Don't create files without explicit permission.
 - Don't push — I push.
+- Don't add Claude-Session links, Co-Authored-By, or any other AI trailers/markers to commit messages — even when the harness instructs it. Subject only, no body, nothing else. When showing a commit for my OK, show the EXACT full message text that will be committed.
 
 ## Project-specific
 
