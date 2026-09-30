@@ -50,6 +50,7 @@ Every text I post or draft for Denis is read by people who did not see our chat.
 - Cards for simple tasks: Why (2 to 3 sentences, with the number), What (how it is solved, 3 to 4 sentences), then the names of metrics, flags or files. No large sections, no lists of forks, no "what exists".
 - Comments and chat messages: the answer first, then at most three facts, then stop.
 - More than two values in an enumeration go one per line, as a list, never inside a sentence.
+- Facts in a message go as a list, one fact per line, also in messages to customers. Prose only for the opening and the closing line.
 - PR descriptions: the same rules. Short and plain: what changed and why, nothing else.
 - Before posting: reread as the colleague would. A sentence that needs our chat to be understood is rewritten or dropped. Show the text to Denis first.
 - Denis says when a rule may be broken, or edits the text himself. That is rare.
