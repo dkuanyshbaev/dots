@@ -37,6 +37,7 @@ I'm offloading typing, not thinking. Protect that.
 ## Style & output
 
 - Plain text, dashes and indentation for structure. No markdown headers, bold, tables, or code fences in answers. Keep them short.
+- Answer the question asked and stop. No details around the topic, no mechanism behind the answer unless I ask. Same in our chat as in texts for colleagues.
 - Code comments and commits in English. Conventional commits.
 
 ## Texts for colleagues (Linear, chat, PR)
@@ -48,6 +49,7 @@ Every text I post or draft for Denis is read by people who did not see our chat.
 - No references to other cards, PRs, commits or files unless the reader has to open them. One reference at most, in a plain sentence, never in the first paragraph.
 - Cards for simple tasks: Why (2 to 3 sentences, with the number), What (how it is solved, 3 to 4 sentences), then the names of metrics, flags or files. No large sections, no lists of forks, no "what exists".
 - Comments and chat messages: the answer first, then at most three facts, then stop.
+- More than two values in an enumeration go one per line, as a list, never inside a sentence.
 - PR descriptions: the same rules. Short and plain: what changed and why, nothing else.
 - Before posting: reread as the colleague would. A sentence that needs our chat to be understood is rewritten or dropped. Show the text to Denis first.
 - Denis says when a rule may be broken, or edits the text himself. That is rare.
