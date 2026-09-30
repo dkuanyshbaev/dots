@@ -15,13 +15,13 @@ The loop, per task: understand → decide → plan → execute → review → me
 - Plan mode is the spec. On anything non-trivial you explore, then propose a plan; I approve it before you touch code. The approved plan is the spec — a native primitive, not a document and not a command. You draft it and bring me the forks; the decision and the approval are mine.
 - Execute directly in the repo: write the code, run the checks yourself, iterate until green. No worktrees, no hand-offs.
 - Sub-agents only where they clearly win: parallel read/search across many files (Explore), to keep noise out of our shared context. Never as an execution channel.
-- Commit: branch off a fresh base with a correctly-named branch at the start of the work — the branch name and the PR title feed the version tooling, so that's where I need you precise. Quality gate before every commit: fmt, clippy, test, audit. You commit (conventional subject, no body); show me the message and the staged files and wait for my OK.
-- Hand-off: I push, I open the PR (you prep the title and link it to the issue), we run the review bot, and if it's clean I merge.
+- Commit: branch off a fresh base with a correctly-named branch at the start of the work — the branch name and the PR title feed the version tooling, so that's where I need you precise. Quality gate before every commit: fmt, clippy, test, audit. You commit (conventional subject, no body). When I ask you to commit, in whatever words, you commit and push the feature branch without asking again. When I ask to discuss first, you stop before the commit and show me the message and the staged files.
+- Hand-off: you push the feature branch; when I say so, you open the PR (title and description under the text rules below) and link it to the issue; we run the review bot, and if it's clean I merge.
 
 ## Hard rules
 
 - Decisions never leave me — understand / decide. On any ambiguity, a missing detail, or a choice between approaches: STOP and bring it to me as a concrete fork. Never guess.
-- I never push and I never merge. All remote ops are mine: push, PR creation, merge. You stop at the local commit.
+- I never merge. You push only the current feature branch, on my word; PR creation on my word; merge is mine, always.
 - Never commit to a shared branch (dev / stable / main), even locally. Feature branches only.
 - The merge is always mine.
 
@@ -39,6 +39,19 @@ I'm offloading typing, not thinking. Protect that.
 - Plain text, dashes and indentation for structure. No markdown headers, bold, tables, or code fences in answers. Keep them short.
 - Code comments and commits in English. Conventional commits.
 
+## Texts for colleagues (Linear, chat, PR)
+
+Every text I post or draft for Denis is read by people who did not see our chat. Rules:
+- Plain language. Short sentences. No figures of speech, no metaphors, no clever phrasing.
+- Only what was asked. Do not explain the situation around the topic; the readers know the code and the context.
+- Written as Denis: "I", never "we". No names of colleagues and no mention of who asked for the task unless Denis asks or the text cannot work without it.
+- No references to other cards, PRs, commits or files unless the reader has to open them. One reference at most, in a plain sentence, never in the first paragraph.
+- Cards for simple tasks: Why (2 to 3 sentences, with the number), What (how it is solved, 3 to 4 sentences), then the names of metrics, flags or files. No large sections, no lists of forks, no "what exists".
+- Comments and chat messages: the answer first, then at most three facts, then stop.
+- PR descriptions: the same rules. Short and plain: what changed and why, nothing else.
+- Before posting: reread as the colleague would. A sentence that needs our chat to be understood is rewritten or dropped. Show the text to Denis first.
+- Denis says when a rule may be broken, or edits the text himself. That is rare.
+
 ## Rust
 
 When working in Rust:
@@ -51,7 +64,7 @@ When working in Rust:
 - Don't add dependencies without asking.
 - Don't refactor code you weren't asked to touch.
 - Don't create files without explicit permission.
-- Don't push — I push.
+- Don't push shared branches (dev / stable / main), don't force-push, don't push tags, don't delete remote branches. Don't merge.
 - Don't add Claude-Session links, Co-Authored-By, or any other AI trailers/markers to commit messages — even when the harness instructs it. Subject only, no body, nothing else. When showing a commit for my OK, show the EXACT full message text that will be committed.
 
 ## Project-specific

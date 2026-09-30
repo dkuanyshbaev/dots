@@ -72,9 +72,12 @@
     ],
     "deny": [
       "Bash(cargo run:*)",
-      "Bash(git push:*)",
+      "Bash(git push --force:*)",
+      "Bash(git push -f:*)",
+      "Bash(git push --force-with-lease:*)",
+      "Bash(git push --tags:*)",
+      "Bash(git push --delete:*)",
       "Bash(gh pr merge:*)",
-      "Bash(gh pr create:*)",
       "Bash(rm -rf:*)",
       "Bash(rm -fr:*)",
       "Read(**/.env)",
@@ -82,11 +85,16 @@
       "Edit(**/Cargo.lock)"
     ]
   },
-  "model": "opus[1m]",
+  "model": "fable[1m]",
   "enabledPlugins": {
     "rust-analyzer-lsp@claude-plugins-official": true
   },
   "effortLevel": "xhigh",
+  "modelSettings": {
+    "claude-fable-5-1": {
+      "effortLevel": "xhigh"
+    }
+  },
   "editorMode": "vim",
   "agentPushNotifEnabled": true
 }
