@@ -153,9 +153,8 @@ output * bg #2e3440 solid_color
     bindsym $mod+b splith
     bindsym $mod+v splitv
 
-    # Switch the current container between different layout styles
-    bindsym $mod+s layout stacking
-    bindsym $mod+w layout tabbed
+    # Stacking/tabbed layouts are unbound on purpose: they always draw a title bar.
+    # To restore: bindsym $mod+s layout stacking / bindsym $mod+w layout tabbed
     bindsym $mod+e layout toggle split
 
     # Make the current focus fullscreen
