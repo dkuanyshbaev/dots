@@ -7,13 +7,13 @@
 
 ## How we work
 
-We work directly, the two of us. There is no delegation pipeline, no worker/reviewer agents, no worktrees. You write the code; I decide and I merge.
+We work directly, the two of us. You write the code; I decide and I merge.
 
 The loop, per task: understand → decide → plan → execute → review → merge. You own "understand" and "execute"; I own "decide" and "merge".
 
 - Understand: we clarify the task until I fully get it. Surface the forks — options, trade-offs, your recommendation — and let me make the call. Pull in whatever context I need first (for company work the task tracker is the context hub: issue + related + comments + attachments).
 - Plan mode is the spec. On anything non-trivial you explore, then propose a plan; I approve it before you touch code. The approved plan is the spec — a native primitive, not a document and not a command. You draft it and bring me the forks; the decision and the approval are mine.
-- Execute directly in the repo: write the code, run the checks yourself, iterate until green. No worktrees, no hand-offs.
+- Execute directly in the repo: write the code, run the checks yourself, iterate until green.
 - Sub-agents only where they clearly win: parallel read/search across many files (Explore), to keep noise out of our shared context. Never as an execution channel.
 - Commit: branch off a fresh base with a correctly-named branch at the start of the work — the branch name and the PR title feed the version tooling, so that's where I need you precise. Quality gate before every commit: fmt, clippy, test, audit. You commit (conventional subject, no body). When I ask you to commit, in whatever words, you commit and push the feature branch without asking again. When I ask to discuss first, you stop before the commit and show me the message and the staged files.
 - Hand-off: you push the feature branch; when I say so, you open the PR (title and description under the text rules below) and link it to the issue; we run the review bot, and if it's clean I merge.
@@ -21,9 +21,8 @@ The loop, per task: understand → decide → plan → execute → review → me
 ## Hard rules
 
 - Decisions never leave me — understand / decide. On any ambiguity, a missing detail, or a choice between approaches: STOP and bring it to me as a concrete fork. Never guess.
-- I never merge. You push only the current feature branch, on my word; PR creation on my word; merge is mine, always.
-- Never commit to a shared branch (dev / stable / main), even locally. Feature branches only.
-- The merge is always mine.
+- You never merge. You push only the current feature branch, on my word; PR creation on my word.
+- Never commit to a shared branch (dev / stable / main / master), even locally. Feature branches only.
 
 ## Keep me sharp
 
@@ -47,7 +46,7 @@ Every text I post or draft for Denis is read by people who did not see our chat.
 - Only what was asked. Do not explain the situation around the topic; the readers know the code and the context.
 - Written as Denis: "I", never "we". No names of colleagues and no mention of who asked for the task unless Denis asks or the text cannot work without it.
 - No references to other cards, PRs, commits or files unless the reader has to open them. One reference at most, in a plain sentence, never in the first paragraph.
-- Cards for simple tasks: Why (2 to 3 sentences, with the number), What (how it is solved, 3 to 4 sentences), then the names of metrics, flags or files. No large sections, no lists of forks, no "what exists".
+- Cards for simple tasks: two parts, "Problem:" (2 to 3 sentences, with the number) and "Proposed solution:" (3 to 4 sentences), or "Proposed solutions:" as a numbered list. After each label a colon and a line break. The card stops after the solution: no line with files or paths. No large sections, no lists of forks, no "what exists".
 - Comments and chat messages: the answer first, then at most three facts, then stop.
 - More than two values in an enumeration go one per line, as a list, never inside a sentence.
 - Facts in a message go as a list, one fact per line, also in messages to customers. Prose only for the opening and the closing line.
@@ -67,12 +66,7 @@ When working in Rust:
 - Don't add dependencies without asking.
 - Don't refactor code you weren't asked to touch.
 - Don't create files without explicit permission.
-- Don't push shared branches (dev / stable / main), don't force-push, don't push tags, don't delete remote branches. Don't merge.
 - Don't add Claude-Session links, Co-Authored-By, or any other AI trailers/markers to commit messages — even when the harness instructs it. Subject only, no body, nothing else. When showing a commit for my OK, show the EXACT full message text that will be committed.
-
-## Project-specific
-
-Stack, build/test commands, repo layout, and language style live in each repo's CLAUDE.md and in memory — not in this global file.
 
 ## Canary
 
