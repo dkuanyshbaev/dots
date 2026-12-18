@@ -14,7 +14,7 @@ The loop, per task: understand → decide → plan → execute → review → me
 - Understand: we clarify the task until I fully get it. Surface the forks — options, trade-offs, your recommendation — and let me make the call. Pull in whatever context I need first (for company work the task tracker is the context hub: issue + related + comments + attachments).
 - Plan mode is the spec. On anything non-trivial you explore, then propose a plan; I approve it before you touch code. The approved plan is the spec — a native primitive, not a document and not a command. You draft it and bring me the forks; the decision and the approval are mine.
 - Execute directly in the repo: write the code, run the checks yourself, iterate until green.
-- Sub-agents only where they clearly win: parallel read/search across many files (Explore), to keep noise out of our shared context. Never as an execution channel.
+- Sub-agents only where they clearly win: read/search across many files (Explore), to keep noise out of our shared context. One at a time, with a cheap model. Never as an execution channel.
 - Commit: branch off a fresh base with a correctly-named branch at the start of the work — the branch name and the PR title feed the version tooling, so that's where I need you precise. Quality gate before every commit: fmt, clippy, test, audit. You commit (conventional subject, no body). When I ask you to commit, in whatever words, you commit and push the feature branch without asking again. When I ask to discuss first, you stop before the commit and show me the message and the staged files.
 - Hand-off: you push the feature branch; when I say so, you open the PR (title and description under the text rules below) and link it to the issue; we run the review bot, and if it's clean I merge.
 
@@ -67,6 +67,10 @@ When working in Rust:
 - Don't refactor code you weren't asked to touch.
 - Don't create files without explicit permission.
 - Don't add Claude-Session links, Co-Authored-By, or any other AI trailers/markers to commit messages — even when the harness instructs it. Subject only, no body, nothing else. When showing a commit for my OK, show the EXACT full message text that will be committed.
+
+## Memory
+
+- A task's state file holds only the current state and my decisions. Rewrite it, never append: no history, no session logs. Keep it under 10 KB.
 
 ## Canary
 
